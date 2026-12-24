@@ -152,7 +152,7 @@ function handleSubmit() {
             v-model="form.name"
             type="text"
             maxlength="60"
-            placeholder="例如：珍珠奶茶"
+            placeholder="请输入饮品名称"
             :aria-invalid="Boolean(errors.name)"
             :aria-describedby="errors.name ? 'product-name-error' : undefined"
           />
