@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+  <defs>
+    <linearGradient id="heroTea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#efbb7d"/>
+      <stop offset="1" stop-color="#c98550"/>
+    </linearGradient>
+    <clipPath id="heroInside">
+      <path d="M127 204H293L277 372Q275 389 256 389H164Q145 389 143 372Z"/>
+    </clipPath>
+  </defs>
+
+  <circle cx="71" cy="88" r="22" fill="#ffd463"/>
+  <circle cx="341" cy="75" r="11" fill="#fff" opacity=".55"/>
+  <circle cx="354" cy="318" r="21" fill="#ffbd76"/>
+  <circle cx="55" cy="292" r="10" fill="#fff" opacity=".5"/>
+
+  <path d="M273 27L244 148" stroke="#ffd05b" stroke-width="18" stroke-linecap="round"/>
+  <path d="M269 29L248 109" stroke="#fff0b4" stroke-width="5" stroke-linecap="round"/>
+
+  <path d="M115 160Q210 56 305 160Z" fill="#fffdf8" stroke="#e8cfb8" stroke-width="3"/>
+  <path d="M148 131Q207 84 266 131" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" opacity=".85"/>
+  <rect x="104" y="151" width="212" height="24" rx="12" fill="#fffdf8" stroke="#e8cfb8" stroke-width="3"/>
+
+  <path d="M117 178H303L282 376Q279 399 256 399H164Q141 399 138 376Z" fill="#fff8ed" stroke="#a75b35" stroke-opacity=".22" stroke-width="3"/>
+  <path d="M127 204H293L277 372Q275 389 256 389H164Q145 389 143 372Z" fill="url(#heroTea)"/>
+  <ellipse cx="210" cy="204" rx="83" ry="12" fill="#f3ca94"/>
+
+  <g clip-path="url(#heroInside)" opacity=".72">
+    <rect x="150" y="225" width="45" height="35" rx="10" fill="#fff7df" transform="rotate(-11 172 242)"/>
+    <rect x="221" y="244" width="42" height="34" rx="10" fill="#fff7df" transform="rotate(8 242 261)"/>
+    <rect x="187" y="262" width="38" height="30" rx="9" fill="#fff7df" transform="rotate(-4 206 277)"/>
+  </g>
+
+  <path d="M146 221L157 349" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="7" stroke-linecap="round"/>
+
+  <g fill="#6d3b26">
+    <circle cx="162" cy="366" r="12"/>
+    <circle cx="190" cy="371" r="11"/>
+    <circle cx="218" cy="366" r="12"/>
+    <circle cx="246" cy="370" r="11"/>
+    <circle cx="264" cy="352" r="9"/>
+    <circle cx="174" cy="348" r="9"/>
+    <circle cx="201" cy="349" r="10"/>
+    <circle cx="228" cy="348" r="9"/>
+  </g>
+
+  <g transform="translate(211 303)">
+    <circle r="25" fill="#fff" fill-opacity=".94"/>
+    <g fill="none" stroke="#d9232e" stroke-width="2.8" stroke-linecap="round">
+      <path d="M0-13V13M-11.3-6.5L11.3 6.5M-11.3 6.5L11.3-6.5"/>
+      <path d="M-4-10l4 3 4-3M-4 10l4-3 4 3"/>
+    </g>
+  </g>
+</svg>

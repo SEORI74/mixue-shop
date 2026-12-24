@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <linearGradient id="fruitTea" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9f70"/>
+      <stop offset="1" stop-color="#ee5d4d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#ffe4de"/>
+  <circle cx="64" cy="53" r="28" fill="#fff4ec" opacity=".8"/>
+  <circle cx="348" cy="242" r="38" fill="#ffc6b5" opacity=".6"/>
+  <ellipse cx="202" cy="269" rx="110" ry="14" fill="#a43d32" opacity=".11"/>
+
+  <path d="M238 31L213 111" stroke="#349381" stroke-width="14" stroke-linecap="round"/>
+  <path d="M234 33L219 88" stroke="#8ad2c2" stroke-width="4" stroke-linecap="round"/>
+
+  <path d="M117 102Q200 46 283 102Z" fill="#fffdf8" stroke="#e8cfb8" stroke-width="2.5"/>
+  <rect x="105" y="94" width="190" height="18" rx="9" fill="#fffdf8" stroke="#e8cfb8" stroke-width="2.5"/>
+
+  <path d="M115 112H285L265 242Q263 259 245 259H155Q137 259 135 242Z" fill="#fffaf2" stroke="#b46a43" stroke-opacity=".2" stroke-width="2.5"/>
+  <path d="M125 139H275L262 238Q260 252 245 252H155Q140 252 138 238Z" fill="url(#fruitTea)"/>
+  <ellipse cx="200" cy="139" rx="75" ry="10" fill="#ffb083"/>
+
+  <g opacity=".72">
+    <rect x="150" y="158" width="39" height="30" rx="9" fill="#fff7df" transform="rotate(-11 169 173)"/>
+    <rect x="205" y="171" width="36" height="30" rx="9" fill="#fff7df" transform="rotate(9 223 186)"/>
+    <rect x="175" y="194" width="32" height="24" rx="8" fill="#fff7df" transform="rotate(-4 191 206)"/>
+  </g>
+  <g fill="#ffd06a" opacity=".8">
+    <circle cx="168" cy="228" r="5"/>
+    <circle cx="191" cy="236" r="4"/>
+    <circle cx="221" cy="224" r="5"/>
+    <circle cx="241" cy="233" r="4"/>
+    <circle cx="198" cy="218" r="4"/>
+  </g>
+  <path d="M146 155L156 234" fill="none" stroke="#fff" stroke-opacity=".4" stroke-width="6" stroke-linecap="round"/>
+
+  <g transform="translate(285 111) rotate(14)">
+    <circle r="31" fill="#ffe05c" stroke="#f1bf32" stroke-width="5"/>
+    <circle r="22" fill="#fff09a"/>
+    <g stroke="#f5ca47" stroke-width="2">
+      <path d="M0-22V22M-22 0H22M-15.6-15.6L15.6 15.6M15.6-15.6L-15.6 15.6"/>
+    </g>
+    <circle r="4" fill="#fff6ba"/>
+  </g>
+  <g transform="translate(268 69) rotate(22)">
+    <ellipse rx="15" ry="7" fill="#61a66f"/>
+    <path d="M-10 0H11" stroke="#3c8153" stroke-width="1.5" stroke-linecap="round"/>
+  </g>
+</svg>
